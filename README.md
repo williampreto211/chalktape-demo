@@ -4,9 +4,9 @@
 
 Chalktape is a web app for high school and college teams that film their games but don't have staff to break the film down. You give it a clip. It tags the players, spots the gap in the play, and shows who could move to close it.
 
-![Volleyball, rugby and soccer plays in Chalktape, each with a suggested change](demo.gif)
+[![Volleyball, rugby and soccer plays in Chalktape, each with a suggested change](demo.gif)](https://williampreto211.github.io/chalktape-demo/)
 
-**[Download the full demo with sound (1 min 14 s, 9 MB)](https://github.com/williampreto211/chalktape-demo/raw/main/demo.mp4)**
+**[Watch the full demo with sound (1 min 14 s)](https://williampreto211.github.io/chalktape-demo/)**
 
 I designed and directed this project and built it with [Claude Code](https://claude.com/claude-code), which wrote the code. This page only holds the demo. The app and its code are private.
 
@@ -52,4 +52,4 @@ The clips are real games shared by their makers on Wikimedia Commons. The teams 
 
 The voice is an AI voice from Google Gemini. The music was made for the demo with code.
 
-`demo.mp4` and `demo.gif` are shared under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0), as the rugby and soccer clips require. That license does not cover the Chalktape app or its code, which are not included here.
+`demo.mp4`, `demo.gif` and `poster.jpg` are shared under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0), as the rugby and soccer clips require. That license does not cover the Chalktape logo, or the app and its code, which are not included here.

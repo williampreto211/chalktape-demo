@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Chalktape demo</title>
+<meta name="description" content="Chalktape turns game film into a plain summary of each play, and a picture of what the team could do instead.">
+<meta property="og:title" content="Chalktape demo">
+<meta property="og:description" content="Game film into a plain summary of each play, and what the team could do instead.">
+<meta property="og:image" content="https://williampreto211.github.io/chalktape-demo/poster.jpg">
+<link rel="icon" href="logo.svg">
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#0b0d17;color:#e9ecf8;font:17px/1.55 "SF Pro Text",system-ui,-apple-system,"Segoe UI",sans-serif}
+main,header,footer{width:min(1120px,100% - 40px);margin-inline:auto}
+header{display:flex;align-items:center;gap:10px;padding:22px 0;font-weight:700;font-size:19px;letter-spacing:-.02em}
+header img{width:30px;height:30px}
+h1{font-size:clamp(32px,5.4vw,60px);line-height:1.04;letter-spacing:-.035em;margin:18px 0 14px;max-width:17ch;text-wrap:balance}
+.lead{color:#b4bbd8;max-width:62ch;margin:0 0 28px}
+video{display:block;width:100%;aspect-ratio:16/9;border-radius:16px;background:#000}
+a{color:#a9bbff;text-underline-offset:3px}
+a:focus-visible,video:focus-visible{outline:3px solid #ffe14a;outline-offset:3px}
+section{margin-top:52px;max-width:72ch}
+h2{font-size:24px;letter-spacing:-.025em;margin:0 0 10px}
+p{margin:0 0 12px}
+ul{margin:0;padding-left:20px}
+li{margin:6px 0}
+footer{margin-top:60px;padding:22px 0 48px;border-top:1px solid #262b45;color:#a1a9c8;font-size:15px}
+footer p,footer li{max-width:80ch}
+footer h2{color:#e9ecf8;font-size:18px}
+</style>
+</head>
+<body>
+<header><img src="logo.svg" alt="">Chalktape</header>
+<main>
+<h1>See the play, and what could work better.</h1>
+<p class="lead">Chalktape is a web app for high school and college teams that film their games but don't have staff to break the film down. The demo is 74 seconds, with sound.</p>
+<video controls playsinline preload="metadata" poster="poster.jpg" src="demo.mp4" aria-label="Chalktape demo, narrated">Your browser can't play this video. <a href="demo.mp4">Download it</a>.</video>
+<section>
+<h2>Work in progress</h2>
+<p>Volleyball, rugby and soccer are live. Other sports wait until their tracking and advice hold up. Chalktape is not fully accurate yet.</p>
+<ul>
+<li>Its settings were tuned on the clips in this demo, so new film will probably score lower.</li>
+<li>The player tags in the demo were corrected by hand.</li>
+<li>Distances and ball speeds are estimates.</li>
+<li>No coach has checked the advice yet.</li>
+</ul>
+</section>
+<section>
+<h2>How it was built</h2>
+<p>I designed and directed this project and built it with <a href="https://claude.com/claude-code">Claude Code</a>, which wrote the code. It uses JavaScript, Node.js, SQLite, FFmpeg, <a href="https://onnxruntime.ai">ONNX Runtime</a> and Apple Vision. Players are found with <a href="https://github.com/Megvii-BaseDetection/YOLOX">YOLOX</a> by Megvii (Apache 2.0), a ready-made model I did not train.</p>
+<p>The app and its code are private. <a href="https://github.com/williampreto211/chalktape-demo">This demo on GitHub</a></p>
+</section>
+</main>
+<footer>
+<h2>Credits</h2>
+<p>The clips are real games from Wikimedia Commons, trimmed, with sound removed and graphics added. The teams and people in them have no connection to Chalktape and have not endorsed it.</p>
+<ul>
+<li>Volleyball: <a href="https://commons.wikimedia.org/wiki/File:Paris_Volley_-_Chaumont,_18_February_2014_-_26.webm">Paris Volley - Chaumont, 18 February 2014 - 26</a> by Shev123, <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0</a></li>
+<li>Rugby: <a href="https://commons.wikimedia.org/wiki/File:2024_World_Rugby_Sevens_Challenger_Montevideo_-_Men%27s_Saturday_V3.webm">2024 World Rugby Sevens Challenger Montevideo - Men's Saturday V3</a> by NaBUru38, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></li>
+<li>Soccer: <a href="https://commons.wikimedia.org/wiki/File:Amateurfu%C3%9Fball_Torschuss_von_oben.webm">Amateurfußball Torschuss von oben</a> by Maximilian Schönherr, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a>, also cropped</li>
+</ul>
+<p style="margin-top:12px">The voice is an AI voice from Google Gemini, and the music was made for the demo with code. The demo video and its pictures are shared under <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a>. That does not cover the Chalktape app, its code or its logo.</p>
+</footer>
+</body>
+</html>
