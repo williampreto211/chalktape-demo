@@ -17,9 +17,10 @@ header{display:flex;align-items:center;gap:10px;padding:22px 0;font-weight:700;f
 header img{width:30px;height:30px}
 h1{font-size:clamp(32px,5.4vw,60px);line-height:1.04;letter-spacing:-.035em;margin:18px 0 14px;max-width:17ch;text-wrap:balance}
 .lead{color:#b4bbd8;max-width:62ch;margin:0 0 28px}
-video{display:block;width:100%;aspect-ratio:16/9;border-radius:16px;background:#000}
+iframe{display:block;width:100%;aspect-ratio:16/9;border:0;border-radius:16px;background:#000}
+.alt{margin-top:12px;color:#b4bbd8;font-size:15px}
 a{color:#a9bbff;text-underline-offset:3px}
-a:focus-visible,video:focus-visible{outline:3px solid #ffe14a;outline-offset:3px}
+a:focus-visible,iframe:focus-visible{outline:3px solid #ffe14a;outline-offset:3px}
 section{margin-top:52px;max-width:72ch}
 h2{font-size:24px;letter-spacing:-.025em;margin:0 0 10px}
 p{margin:0 0 12px}
@@ -35,7 +36,8 @@ footer h2{color:#e9ecf8;font-size:18px}
 <main>
 <h1>See the play, and what could work better.</h1>
 <p class="lead">Chalktape is a web app for high school and college teams that film their games but don't have staff to break the film down. The demo is 74 seconds, with sound.</p>
-<video controls playsinline preload="metadata" poster="poster.jpg" src="demo.mp4?v=2" aria-label="Chalktape demo, narrated">Your browser can't play this video. <a href="demo.mp4">Download it</a>.</video>
+<iframe src="https://www.youtube-nocookie.com/embed/mt7ruSwQde0?rel=0" title="Chalktape demo, narrated" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+<p class="alt">Not playing? <a href="https://youtu.be/mt7ruSwQde0">Watch on YouTube</a> or <a href="demo.mp4">open the video file</a>.</p>
 <section>
 <h2>Work in progress</h2>
 <p>Volleyball, rugby and soccer are live. Other sports wait until their tracking and advice hold up. Chalktape is not fully accurate yet.</p>
